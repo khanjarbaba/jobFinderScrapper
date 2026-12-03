@@ -1,6 +1,6 @@
-# Job Digest — 2026-12-01 20:23 UTC
+# Job Digest — 2026-12-03 01:34 UTC
 
-16 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Tue, 01 Dec 2026 00:02:31 +0000.
+17 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Thu, 03 Dec 2026 00:02:31 +0000.
 
 ## 🏠 Remote
 
@@ -653,6 +653,91 @@ Work your way. Enjoy flexible and remote-friendly working options, relocation op
 Our hiring process for this role:
 For any questions, you can contact your Talent Partner (TP), Benedetta, at (
 Find more English Speaking Jobs in Germany on Arbeitnow
+```
+---
+
+---
+## Tether Operations Limited — Technical Product Manager, P2P Core (100% Remote)
+Location: Remote job | Employer type: Product/PaaS-SaaS
+Match score: 70/100 — Heuristic match: 2 product/SaaS keyword hit(s), seniority=fits, employer_type=product
+Salary: Not disclosed
+Apply link: https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/technical-product-manager-p2p-core-100-remote-united-kindom-312346
+
+### JD (paste this into CV Project)
+```
+Join Tether and Shape the Future of Digital Finance
+At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction.
+Innovate with Tether
+Tether Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT, relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services.
+But that’s just the beginning:
+Tether Power: Driving sustainable growth, our energy solutions optimize excess power for Bitcoin mining using eco-friendly practices in state-of-the-art, geo-diverse facilities.
+Tether Data: Fueling breakthroughs in AI and peer-to-peer technology, we reduce infrastructure costs and enhance global communications with cutting-edge solutions like KEET, our flagship app that redefines secure and private data sharing.
+Tether Education: Democratizing access to top-tier digital learning, we empower individuals to thrive in the digital and gig economies, driving global growth and opportunity.
+Tether Evolution: At the intersection of technology and human potential, we are pushing the boundaries of what is possible, crafting a future where innovation and human capabilities merge in powerful, unprecedented ways.
+Why Join Us?
+Our team is a global talent powerhouse, working remotely from every corner of the world. If you’re passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. We’ve grown fast, stayed lean, and secured our place as a leader in the industry.
+If you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you.
+Are you ready to be part of the future?
+About the job
+P2P Core is the data and transport stack under every Tether product that runs without servers. Keet, QVAC, WDK, MDK and Pear apps all depend on it: Hypercore, Hyperswarm, HyperDHT, Autobee, Hyperbee2 and Corestore, running on Bare.
+You will own P2P Core as a platform product. That means its roadmap, its reliability targets and its adoption by internal product teams and outside developers. Success is measured by how fast those teams ship on the stack and how rarely it is the reason they slip.
+This is a builder role. You will read code and build prototypes with AI tools, and you will also take a clear plan to leadership. Strategy alone will not carry it.
+Responsibilities
+Vision and strategy
+Set the long term vision for P2P Core as the shared foundation for Tether's products.
+Benchmark the stack against libp2p, IPFS, WebRTC and cloud sync services, and decide where to match them and where to lead.
+Merge the needs of Keet, QVAC, WDK and MDK into one platform roadmap and defend the tradeoffs.
+Present direction and progress to leadership and the board.
+Technical product leadership
+Know the stack in depth: Hypercore, Hyperswarm, HyperDHT, Autobee, Hyperbee2 and Corestore.
+Work with engineering on the hard problems, including holepunching success rates, replication speed, multiwriter consistency, storage growth and performance on mobile and constrained devices.
+Define stable API contracts that product teams can build on without breaking.
+Set reliability targets (connection success, time to first peer, sync latency) and hold the stack to them.
+Rapid prototyping with AI
+Use AI tools to build sample apps and prototypes on the stack, so an API is tested before engineering commits to it.
+Write reference apps and benchmarks that surface developer friction early.
+Execution and team leadership
+Run sprint cadence with the core engineers and keep the roadmap and tracker current.
+Arbitrate competing requests from the product teams that consume the stack.
+Hold the team accountable for delivery dates and quality.
+Developer adoption and releases
+Own versioning, release notes, deprecation policy and migration paths for every module.
+Own the P2P Core documentation and its place on the Dev Portal, working with DevRel.
+Partner with DevRel to promote peer to peer technology and grow adoption beyond Tether. That covers talks, tutorials and hackathons, plus hands on support for outside teams building on the stack.
+Track adoption across internal integrations and external projects, using telemetry that preserves user privacy.
+Feed what developers report back into the roadmap.
+Mandatory requirements
+8+ years in product management, including ownership of a developer platform, SDK, protocol or infrastructure product.
+A shipped platform adopted by several product teams or a large external developer base.
+Experience leading engineers through sprint cycles.
+Strong JavaScript and Node.js, enough to review code and build working prototypes.
+A solid grasp of distributed systems: replication, consistency models, append only logs or CRDTs, and peer networking with NAT traversal.
+Judgment in API design, with experience managing versioning and breaking changes.
+Demonstrated use of AI tools for rapid prototyping.
+Clear communication with engineers, leadership and the board.
+Sound judgment under uncertainty and willingness to work at high intensity.
+Excellent written and spoken English.
+Nice to have
+Hands on work with Holepunch, Pear, Hypercore or Bare.
+Experience with libp2p, IPFS, BitTorrent, WebRTC or another peer protocol.
+A background in cryptography, security or privacy engineering.
+Shipping to mobile or embedded targets, or writing C/Rust and native addons.
+Open source maintainer or contributor experience.
+An engineering or computer science degree.
+Familiarity with Git and issue trackers.
+Why this role
+Every Tether product that runs without servers stands on P2P Core. Whoever owns it decides how fast those products move and how far they scale with no data centre behind them. Few roles anywhere put one person in charge of a production peer to peer stack with this many products on top.
+How to apply
+Include a link to something you shipped or prototyped, ideally on a peer to peer stack. Add a few sentences on what you would change in P2P Core in your first 90 days.
+Important information for candidates
+Recruitment scams have become increasingly common. To protect yourself, please keep the following in mind when applying for roles:
+Apply only through our official channels. We do not use third-party platforms or agencies for recruitment unless clearly stated. All open roles are listed on our official careers page: https://tether.recruitee.com/
+Verify the recruiter’s identity. All our recruiters have verified LinkedIn profiles. If you’re unsure, you can confirm their identity by checking their profile or contacting us through our website.
+Be cautious of unusual communication methods. We do not conduct interviews over WhatsApp, Telegram, or SMS. All communication is done through official company emails and platforms.
+Double-check email addresses. All communication from us will come from emails ending in @tether.to or @tether.io
+We will never request payment or financial details. If someone asks for personal financial information or payment at any point during the hiring process, it is a scam. Please report it immediately.
+When in doubt, feel free to reach out through our official website.
+Find Jobs in United Kingdom on Arbeitnow
 ```
 ---
 
