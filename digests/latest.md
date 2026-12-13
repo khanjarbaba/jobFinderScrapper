@@ -1,6 +1,6 @@
-# Job Digest — 2026-12-12 17:42 UTC
+# Job Digest — 2026-12-13 16:59 UTC
 
-20 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Sat, 12 Dec 2026 00:02:32 +0000.
+20 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Sun, 13 Dec 2026 00:02:32 +0000.
 
 ## 🏠 Remote
 
