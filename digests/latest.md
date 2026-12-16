@@ -1,6 +1,6 @@
-# Job Digest — 2026-12-15 22:36 UTC
+# Job Digest — 2026-12-16 13:57 UTC
 
-20 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Tue, 15 Dec 2026 00:02:31 +0000.
+21 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Wed, 16 Dec 2026 00:02:31 +0000.
 
 ## 🏠 Remote
 
@@ -216,6 +216,81 @@ This is a full-time, U.S.-based remote position. Candidates should be comfortabl
 Equal Employment Opportunity
 Premier Global Links LLC is an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, or any other status protected by applicable law.
 To apply: https://weworkremotely.com/remote-jobs/premier-global-links-llc-senior-technical-product-manager
+```
+---
+
+---
+## agiloft — Product Owner, Integrations
+Location: US Only | Employer type: Product/PaaS-SaaS
+Match score: 75/100 — Heuristic match: 5 product/SaaS keyword hit(s), seniority=fits, employer_type=product
+Salary: Not disclosed
+Apply link: https://remoteOK.com/remote-jobs/remote-product-owner-integrations-agiloft-1138963
+
+### JD (paste this into CV Project)
+```
+As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage. Employing powerful, pragmatic artificial intelligence as a legal force multiplier, and robust integration capabilities as a data liberator, organizations around the world trust Agiloftâs certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle.
+Top analysts like Gartner, Forrester, and IDC agree, all showing Agiloft as a leader in the CLM space. Our no code platform is easily managed and administered by business users, which is why Agiloft is the contract you keep: nearly a full 100% of new customers are satisfied with their initial implementations, and some 97% of customers renew every year. Ours is a growing, vibrant, successful company that is at the forefront of a market that is becoming a must-have for all organizations.
+We believe that the way to build the strongest, most vibrant place to work is to bring in individuals from all walks of life, and to support them in bringing their authentic selves to their day, every day. Our working philosophy is that âEX = CXâ: when employee experience is excellent, so is customer experience. We support multiple Employee Resource Groups (ERGs), and offer a working environment that supports healthy work/life balance, including floating holidays and a quarterly, no-questions-asked wellness day.
+Position Overview
+As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using our flexible Data-first Agreement Platform (DAP). With contract data as the foundation, customers quickly and collaboratively reach agreement and leverage contract visibility to thrive with competitive advantage.
+Employing powerful, pragmatic artificial intelligence as a legal force multiplier and robust integration capabilities as a data liberator, organizations around the world trust Agiloft's certified implementers to deliver connected, intelligent, and autonomous solutions across the entire contract lifecycle. Top analysts â Gartner, Forrester, and IDC â recognize Agiloft as a leader in the CLM space.
+Job ResponsibilitiesWhat You'll Own
+Legacy Integrations
+Â
+Own the backlog and lifecycle for Agiloft's legacy integrations â including the legacy Salesforce integration, External System Adapter (ESA) based syncs such as Microsoft Exchange, database and JDBC integrations, and third party connectors.
+Execute deprecation and migration plans that move customers onto modern paths (e.g., the Agiloft for Salesforce 2nd-generation managed package, Integration Hub, and the REST/v2 API), in partnership with CS, PS, Sales, and Support.
+Triage defects and escalations, make clear fix-versus-migrate calls, and keep customers and internal teams informed on supportability and timelines.
+Own the product backlog for Agiloft's DocuSign and Adobe Sign integrations â envelope and agreement creation, signer and tag handling, user management and impersonation, authentication (JWT and Authorization Code Grant), and status sync back to contract records.
+E-Signature (DocuSign & Adobe Sign)
+Translate enterprise customer enhancement requests into well-scoped stories and acceptance criteria, and drive spikes, design, and delivery with engineering.
+Stay current on DocuSign and Adobe Sign API changes, deprecations, and compliance considerations and plan the work needed to keep the integrations secure and compliant.
+Partner with the AI product team so Agiloft's AI-driven e-signature experiences build on a reliable integration foundation.
+Workato OEM & Integration Hub Operations
+Run the day-to-day operation of Agiloft's embedded Workato OEM platform across hundreds of managed customer workspaces â provisioning, configuration, connector versions, and release readiness.
+Own the Agiloft Workato connector backlog (bugs, enhancements, API v2 support) and the quality of our out-of-the-box recipe library.
+Monitor task consumption, job failures, and recipe health; flag customers trending toward usage limits; and support the transition to task-based usage tiers with CS, Sales, and Finance.
+Serve as the primary day-to-day contact with Workato's partner and support teams â escalating platform issues, tracking roadmap changes, and assessing their impact on Agiloft customers.
+Contribute Integration Hub insights to the monthly operating review and keep internal teams aligned on what's working, what isn't, and what's next.
+Backlog, Delivery & Quality
+Maintain a groomed, prioritized backlog across all owned areas; write clear user stories with testable acceptance criteria; and participate in sprint planning, refinement, and reviews.
+Partner with QA and engineering on regression and automated integration testing so releases ship without breaking customer integrations.
+Write and maintain release notes, enablement content, and help documentation with the docs team.
+Customer & Cross-functional Support
+Act as the escalation point for integration questions from Support, CS, and PS; join customer calls when needed to diagnose issues and set expectations.
+Turn recurring tickets and field feedback into product fixes, documentation, or self-service improvements that reduce cost-to-serve.
+Required QualificationsRequired Qualifications
+3â5 years of experience as a Product Owner, Product Manager, Technical Product Analyst, or Solutions/Integration Engineer, with at least 2 years working on integrations or API products
+Hands-on understanding of REST APIs, OAuth 2.0/JWT authentication, webhooks, and common integration patterns
+Experience with iPaaS or workflow automation platforms â able to read, debug, and reason about recipes, connectors, and job logs
+Proven ability to own and prioritize a backlog, write clear user stories and acceptance criteria, and work in Agile/Scrum with engineering and QA
+Strong troubleshooting skills and comfort working directly with customers and support teams on production issues
+Clear, concise communicator who can explain technical trade-offs to non-technical stakeholders
+Organized and dependable across multiple concurrent workstreams in a fast-moving, remote environment
+Preferred QualificationsÂ
+Direct experience with Workato, especially embedded/OEM deployments, or comparable iPaaS platforms (MuleSoft, Boomi, Tray)
+Experience with DocuSign or Adobe Acrobat Sign APIs and e-signature workflows
+Experience with Salesforce integrations, managed packages, or CRM-to-CLM data flows
+Background in CLM, legal tech, or enterprise SaaS integrations
+Experience leading deprecation or migration programs for legacy integrations
+Familiarity with consumption- or task-based usage models and usage monitoring
+Exposure to MCP, AI agents, or LLM-enabled integration tooling
+Product Owner certification (CSPO, PSPO) or equivalent
+What Makes a Strong Fit
+Operationally minded â you enjoy keeping live systems healthy and take ownership when something breaks
+Technically curious â comfortable digging into API calls, payloads, and logs to find root cause
+Decisive prioritizer â able to balance customer escalations, maintenance, and enhancements without losing momentum
+Customer-empathetic â you understand that integrations sit in the middle of customers' critical business processes
+A builder of repeatable processes â runbooks, documentation, and playbooks that make the next issue easier to solve
+In Your First 6 Months
+Learn the current integration estate: legacy integrations, DocuSign and Adobe Sign, the Agiloft Workato connector, and Integration Hub â their customers, usage, and top pain points.
+Take over the e-signature and Workato connector backlogs and deliver a first set of prioritized enhancements and fixes.
+Establish a regular operating rhythm with Workato, Support, and CS for OEM platform health, task consumption, and escalations.
+Â
+Ensuring a diverse and inclusive workplace is our priority. We are committed to an environment of acceptance where you are free to bring your full self to work. All employment decisions at Agiloft are based on business needs, job requirements, and individual qualifications without regard to race, color, religion or belief, national or social ethnic origin, sex, age, sexual orientation, gender identity and/or expression, parental status, marital status, Veteran status, or any other status protected by the laws or regulations in the locations where we operate. If you have a need that requires accommodation during the recruiting process, please let us know by contacting Director, Talent Acquisition, Brad Toothman at brad.toothman@agiloft.com.
+Â
+Applicants from underrepresented groups such as minorities, veterans, or individuals with disabilities encouraged to apply.
+Applications will be reviewed as submitted. There will be no application deadline for this opportunity.
+Please mention the word **SMILINGLY** and tag RMy40Mi4xNTcuMTY3 when applying to show you read the job post completely (#RMy40Mi4xNTcuMTY3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
 ```
 ---
 
