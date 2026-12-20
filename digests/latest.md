@@ -1,6 +1,6 @@
-# Job Digest — 2026-12-19 08:53 UTC
+# Job Digest — 2026-12-20 08:58 UTC
 
-23 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Sat, 19 Dec 2026 00:02:31 +0000.
+23 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Sun, 20 Dec 2026 00:02:31 +0000.
 
 ## 🏠 Remote
 
@@ -216,93 +216,6 @@ This is a full-time, U.S.-based remote position. Candidates should be comfortabl
 Equal Employment Opportunity
 Premier Global Links LLC is an Equal Opportunity Employer. We consider qualified applicants without regard to race, color, religion, sex, national origin, age, disability, veteran status, or any other status protected by applicable law.
 To apply: https://weworkremotely.com/remote-jobs/premier-global-links-llc-senior-technical-product-manager
-```
----
-
----
-## Tether Operations Limited — Senior Technical Product Manager - Keet (100% Remote)
-Location: Remote job | Employer type: Product/PaaS-SaaS
-Match score: 75/100 — Heuristic match: 3 product/SaaS keyword hit(s), seniority=fits, employer_type=product
-Salary: Not disclosed
-Apply link: https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/senior-technical-product-manager-keet-100-remote-united-kindom-349220
-
-### JD (paste this into CV Project)
-```
-Join Tether and Shape the Future of Digital Finance
-At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction.
-Innovate with Tether
-Stable Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT, relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services.
-But that’s just the beginning:
-Stable Intelligence: AI that runs locally on people’s own devices, private and owned by its user. We believe local AI, connected peer-to-peer, is the only way AI can scale to a world of 10 billion people, 10 billion robots and a trillion AI agents.
-Stable Communications: Peer-to-peer technology that lets people and machines talk directly, with no servers in between, so communication stays free and can’t be switched off.
-Stable Energy: Electricity is the base layer of everything else. We help bring power to places the grid never reached, and turn excess energy into security for the Bitcoin network.
-Why Join Us?
-Our team is a global talent powerhouse, working remotely from every corner of the world. If you’re passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. We’ve grown fast, stayed lean, and secured our place as a leader in the industry.
-If you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you.
-Are you ready to be part of the future?
-About the job
-Keet is a fully peer-to-peer messaging and video calling app built on Holepunch's P2P stack. There are no servers, no middlemen, and no data harvesting. People talk directly to each other, with end-to-end encryption by design.
-We are looking for a Senior Technical Product Manager to own the product vision for Keet and drive its long-term growth. You will define where the product goes, build alignment with leadership and the team, and lead the execution that gets it there.
-The ideal candidate brings three things: proven product leadership on consumer products, the technical depth to work closely with engineers on complex systems, and a hands-on approach that includes using AI tools to prototype and test ideas quickly.
-You will stay close to the details: tracking dependencies, raising risks early, and keeping several workstreams moving at once. This role suits someone who enjoys both setting strategy and being directly involved in delivery, from concept to production.
-Responsibilities
-Vision & Strategy
-Own and communicate the long-term product vision for Keet as a leading private communication app.
-Analyze WhatsApp, Telegram, Signal, LINE, WeChat and emerging competitors in messaging and communication to find where Keet can differentiate, and shape the roadmap around it.
-Present product strategy, metrics and progress to senior leadership.
-Define a growth strategy across acquisition, activation, retention and engagement, with measurable goals.
-Technical Product Leadership
-Build a working understanding of the underlying p2p technology and translate its capabilities and constraints into product decisions.
-Partner with engineering on complex technical p2p challenges such as offline sync, multi-device support, notifications and mobile performance.
-Own the quality of core experiences, including messaging and real-time calling.
-Define clear feature tiers, separating stable from experimental functionality.
-Rapid Prototyping with AI
-Use AI and design tools to create prototypes and demos that validate ideas before committing engineering resources.
-Make ideas tangible for the team, users and leadership early in the process.
-Execution & Team Leadership
-Lead the product team and run the sprint cadence, including planning, prioritization, reviews and retrospectives.
-Own deliverables from concept through release, testing and post-launch iteration.
-Keep roadmaps and issue trackers accurate and aligned with priorities.
-Coordinate across engineering, QA, design, marketing and business stakeholders, and manage cross-team dependencies.
-Communicate status, risks and timeline changes openly, and address accountability when needed.
-Release & Distribution
-Own the mobile release process for iOS and Android, including store submissions, compliance and release management.
-Oversee desktop distribution across macOS, Windows and Linux.
-Establish privacy-conscious crash reporting and analytics that turn user feedback into actionable engineering input.
-Mandatory:
-8+ years of product management experience, including time in a senior or lead role owning a consumer product end to end.
-A track record of shipping features that real users rely on, and measuring their impact. (millions of users or more).
-Experience working closely with engineering teams and running planning or sprint processes.
-Experience releasing mobile apps on iOS and/or Android.
-Intuition for distributed and local-first systems. You don't need P2P expertise, because our core abstracts it away, but you should be able to reason about sync, offline behavior and consistency trade-offs.
-Comfort using AI tools to speed up your work, such as prototyping, research or writing.
-Clear written and spoken communication in English, including presenting to senior stakeholders.
-Good judgment when prioritizing, and the ability to make decisions with incomplete information.
-Nice to have:
-Product leadership experience at a major messaging app such as WhatsApp, Telegram, LINE, WeChat, Signal, Viber or KakaoTalk.
-Experience with peer-to-peer technologies, distributed systems or decentralized protocols. Prior exposure to Holepunch, Pear or Hypercore is a strong plus.
-Experience growing a product in emerging markets or across multiple regions and languages.
-A background in privacy, encryption or security-focused products.
-Familiarity with Electron, React Native or similar cross-platform frameworks, as well as installer systems, boot performance and Linux packaging (Snap, AppImage, Flatpak).
-A solid understanding of testing approaches (unit, integation, end-to-end), test automation and performance testing.
-An engineering background or computer science degree.
-Experience with Git, issue trackers and modern collaboration tools.
-Why this role:
-The next billion-user communication app will not run on someone else's servers. If you want to be the person who defines it, presents it to the board, prototypes it yourself, and then leads the team that ships it, we want to hear from you.
-In your application, include a link to a product you have shipped or a prototype you have built, along with a few sentences on how you would take Keet to 1 billion users.
-Important information for candidates
-Recruitment scams have become increasingly common. To protect yourself, please keep the following in mind when applying for roles:
-Apply only through our official channels. We do not use third-party platforms or agencies for recruitment unless clearly stated. All open roles are listed on our official careers page: https://tether.recruitee.com/
-Verify the recruiter’s identity. All our recruiters have verified LinkedIn profiles. If you’re unsure, you can confirm their identity by checking their profile or contacting us through our website.
-Be cautious of unusual communication methods. We do not conduct interviews over WhatsApp, Telegram, or SMS. All communication is done through official company emails and platforms.
-Double-check email addresses. All communication from us will come from emails ending in @tether.to or @tether.io
-We will never request payment or financial details. If someone asks for personal financial information or payment at any point during the hiring process, it is a scam. Please report it immediately.
-When in doubt, feel free to reach out through our official website.
-Recruitment Data & Security Disclaimer
-As part of the hiring process at Tether, we collect personal data such as your name, contact details, location, job preferences, education and employment history, and other information you voluntarily provide. This data is used solely for recruitment purposes, processed in accordance with applicable data protection laws, including the General Data Protection Regulation (GDPR), and retained only for as long as necessary to fulfill its purpose.
-All assessments and recruitment-related communications are conducted exclusively through official Tether email addresses (e.g., tether.io ). Tether does not use other channels (such as WhatsApp, Telegram, or SMS) for recruitment communication and does not distribute assessments or sensitive links via those means.
-As part of our secure and compliant recruitment process, we may use approved third-party platforms to facilitate candidate assessments. For more information, please refer to our Candidate Privacy Notice and Interview Recording Consent. All candidates have the right to access, correct, or delete their personal data and to withdraw consent at any time, where applicable.
-Find more English Speaking Jobs in United Kingdom on Arbeitnow
 ```
 ---
 
@@ -931,6 +844,93 @@ Work your way. Enjoy flexible and remote-friendly working options, relocation op
 Our hiring process for this role:
 For any questions, you can contact your Talent Partner (TP), Benedetta, at (
 Find more English Speaking Jobs in Germany on Arbeitnow
+```
+---
+
+---
+## Tether Operations Limited — Senior Technical Product Manager - Keet (100% Remote)
+Location: Remote job | Employer type: Product/PaaS-SaaS
+Match score: 75/100 — Heuristic match: 3 product/SaaS keyword hit(s), seniority=fits, employer_type=product
+Salary: Not disclosed
+Apply link: https://www.arbeitnow.co.uk/jobs/companies/tether-operations-limited/senior-technical-product-manager-keet-100-remote-united-kindom-349220
+
+### JD (paste this into CV Project)
+```
+Join Tether and Shape the Future of Digital Finance
+At Tether, we’re not just building products, we’re pioneering a global financial revolution. Our cutting-edge solutions empower businesses—from exchanges and wallets to payment processors and ATMs—to seamlessly integrate reserve-backed tokens across blockchains. By harnessing the power of blockchain technology, Tether enables you to store, send, and receive digital tokens instantly, securely, and globally, all at a fraction of the cost. Transparency is the bedrock of everything we do, ensuring trust in every transaction.
+Innovate with Tether
+Stable Finance: Our innovative product suite features the world’s most trusted stablecoin, USDT, relied upon by hundreds of millions worldwide, alongside pioneering digital asset tokenization services.
+But that’s just the beginning:
+Stable Intelligence: AI that runs locally on people’s own devices, private and owned by its user. We believe local AI, connected peer-to-peer, is the only way AI can scale to a world of 10 billion people, 10 billion robots and a trillion AI agents.
+Stable Communications: Peer-to-peer technology that lets people and machines talk directly, with no servers in between, so communication stays free and can’t be switched off.
+Stable Energy: Electricity is the base layer of everything else. We help bring power to places the grid never reached, and turn excess energy into security for the Bitcoin network.
+Why Join Us?
+Our team is a global talent powerhouse, working remotely from every corner of the world. If you’re passionate about making a mark in the fintech space, this is your opportunity to collaborate with some of the brightest minds, pushing boundaries and setting new standards. We’ve grown fast, stayed lean, and secured our place as a leader in the industry.
+If you have excellent English communication skills and are ready to contribute to the most innovative platform on the planet, Tether is the place for you.
+Are you ready to be part of the future?
+About the job
+Keet is a fully peer-to-peer messaging and video calling app built on Holepunch's P2P stack. There are no servers, no middlemen, and no data harvesting. People talk directly to each other, with end-to-end encryption by design.
+We are looking for a Senior Technical Product Manager to own the product vision for Keet and drive its long-term growth. You will define where the product goes, build alignment with leadership and the team, and lead the execution that gets it there.
+The ideal candidate brings three things: proven product leadership on consumer products, the technical depth to work closely with engineers on complex systems, and a hands-on approach that includes using AI tools to prototype and test ideas quickly.
+You will stay close to the details: tracking dependencies, raising risks early, and keeping several workstreams moving at once. This role suits someone who enjoys both setting strategy and being directly involved in delivery, from concept to production.
+Responsibilities
+Vision & Strategy
+Own and communicate the long-term product vision for Keet as a leading private communication app.
+Analyze WhatsApp, Telegram, Signal, LINE, WeChat and emerging competitors in messaging and communication to find where Keet can differentiate, and shape the roadmap around it.
+Present product strategy, metrics and progress to senior leadership.
+Define a growth strategy across acquisition, activation, retention and engagement, with measurable goals.
+Technical Product Leadership
+Build a working understanding of the underlying p2p technology and translate its capabilities and constraints into product decisions.
+Partner with engineering on complex technical p2p challenges such as offline sync, multi-device support, notifications and mobile performance.
+Own the quality of core experiences, including messaging and real-time calling.
+Define clear feature tiers, separating stable from experimental functionality.
+Rapid Prototyping with AI
+Use AI and design tools to create prototypes and demos that validate ideas before committing engineering resources.
+Make ideas tangible for the team, users and leadership early in the process.
+Execution & Team Leadership
+Lead the product team and run the sprint cadence, including planning, prioritization, reviews and retrospectives.
+Own deliverables from concept through release, testing and post-launch iteration.
+Keep roadmaps and issue trackers accurate and aligned with priorities.
+Coordinate across engineering, QA, design, marketing and business stakeholders, and manage cross-team dependencies.
+Communicate status, risks and timeline changes openly, and address accountability when needed.
+Release & Distribution
+Own the mobile release process for iOS and Android, including store submissions, compliance and release management.
+Oversee desktop distribution across macOS, Windows and Linux.
+Establish privacy-conscious crash reporting and analytics that turn user feedback into actionable engineering input.
+Mandatory:
+8+ years of product management experience, including time in a senior or lead role owning a consumer product end to end.
+A track record of shipping features that real users rely on, and measuring their impact. (millions of users or more).
+Experience working closely with engineering teams and running planning or sprint processes.
+Experience releasing mobile apps on iOS and/or Android.
+Intuition for distributed and local-first systems. You don't need P2P expertise, because our core abstracts it away, but you should be able to reason about sync, offline behavior and consistency trade-offs.
+Comfort using AI tools to speed up your work, such as prototyping, research or writing.
+Clear written and spoken communication in English, including presenting to senior stakeholders.
+Good judgment when prioritizing, and the ability to make decisions with incomplete information.
+Nice to have:
+Product leadership experience at a major messaging app such as WhatsApp, Telegram, LINE, WeChat, Signal, Viber or KakaoTalk.
+Experience with peer-to-peer technologies, distributed systems or decentralized protocols. Prior exposure to Holepunch, Pear or Hypercore is a strong plus.
+Experience growing a product in emerging markets or across multiple regions and languages.
+A background in privacy, encryption or security-focused products.
+Familiarity with Electron, React Native or similar cross-platform frameworks, as well as installer systems, boot performance and Linux packaging (Snap, AppImage, Flatpak).
+A solid understanding of testing approaches (unit, integation, end-to-end), test automation and performance testing.
+An engineering background or computer science degree.
+Experience with Git, issue trackers and modern collaboration tools.
+Why this role:
+The next billion-user communication app will not run on someone else's servers. If you want to be the person who defines it, presents it to the board, prototypes it yourself, and then leads the team that ships it, we want to hear from you.
+In your application, include a link to a product you have shipped or a prototype you have built, along with a few sentences on how you would take Keet to 1 billion users.
+Important information for candidates
+Recruitment scams have become increasingly common. To protect yourself, please keep the following in mind when applying for roles:
+Apply only through our official channels. We do not use third-party platforms or agencies for recruitment unless clearly stated. All open roles are listed on our official careers page: https://tether.recruitee.com/
+Verify the recruiter’s identity. All our recruiters have verified LinkedIn profiles. If you’re unsure, you can confirm their identity by checking their profile or contacting us through our website.
+Be cautious of unusual communication methods. We do not conduct interviews over WhatsApp, Telegram, or SMS. All communication is done through official company emails and platforms.
+Double-check email addresses. All communication from us will come from emails ending in @tether.to or @tether.io
+We will never request payment or financial details. If someone asks for personal financial information or payment at any point during the hiring process, it is a scam. Please report it immediately.
+When in doubt, feel free to reach out through our official website.
+Recruitment Data & Security Disclaimer
+As part of the hiring process at Tether, we collect personal data such as your name, contact details, location, job preferences, education and employment history, and other information you voluntarily provide. This data is used solely for recruitment purposes, processed in accordance with applicable data protection laws, including the General Data Protection Regulation (GDPR), and retained only for as long as necessary to fulfill its purpose.
+All assessments and recruitment-related communications are conducted exclusively through official Tether email addresses (e.g., tether.io ). Tether does not use other channels (such as WhatsApp, Telegram, or SMS) for recruitment communication and does not distribute assessments or sensitive links via those means.
+As part of our secure and compliant recruitment process, we may use approved third-party platforms to facilitate candidate assessments. For more information, please refer to our Candidate Privacy Notice and Interview Recording Consent. All candidates have the right to access, correct, or delete their personal data and to withdraw consent at any time, where applicable.
+Find more English Speaking Jobs in United Kingdom on Arbeitnow
 ```
 ---
 
