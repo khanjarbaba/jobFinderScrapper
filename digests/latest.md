@@ -1,6 +1,6 @@
-# Job Digest — 2026-12-24 09:48 UTC
+# Job Digest — 2026-12-25 09:52 UTC
 
-24 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Thu, 24 Dec 2026 00:02:31 +0000.
+25 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Fri, 25 Dec 2026 00:02:31 +0000.
 
 ## 🏠 Remote
 
@@ -935,68 +935,42 @@ Find more English Speaking Jobs in United Kingdom on Arbeitnow
 ---
 
 ---
-## Veeva Systems — Technical Product Manager (AI) - PromoMats - Commercial Content
-Location: Worldwide (remote) | Employer type: Product/PaaS-SaaS
+## NVIDIA — CUDA Python Technical Product Manager
+Location: US Only | Employer type: Product/PaaS-SaaS
 Match score: 70/100 — Heuristic match: 2 product/SaaS keyword hit(s), seniority=fits, employer_type=product
-Salary: ₹69.7-153.3 LPA, stated (converted from USD)
-Apply link: https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+Salary: Not disclosed
+Apply link: https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507
 
 ### JD (paste this into CV Project)
 ```
-Headquarters: Massachusetts - Boston
-Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.
-At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors.
-As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.
-Join us in transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities.
-The Role
-We are looking for an innate product manager that critically evaluates and refines outputs throughout the product lifecycle. This means utilizing AI tools such as Gemini when framing a concept, challenging design approach with Claude Code, and delivering specifications both a human and an agent can interpret. This product manager can lead technical design conversations with engineering and then pivot to strategic product direction presentations with customers.
-As an AI Product Manager you will design, prototype, and deliver AI solutions that assist customers in being efficient and productive. Veeva Vault PromoMats is an end-to-end commercial content and digital asset management solution that helps life science companies of all sizes manage compliant marketing messages.
-You will go deep on building AI-powered features and agents that assist with and automate the commercial content lifecycle. From streamlining the creation of compliant content through the governance of foundational components to accelerating Medical, Legal, and Regulatory reviews.
-What You’ll Do
-Go deep on AI orchestration & Data models: Lead the hands-on design and development of AI agents and tools. Be an expert in data flow orchestration, data modeling, RAG architectures, and prompt engineering.
-Use AI: Prototype, configure, and validate AI solutions by collaborating with AI tools and applying strong judgment to question outputs, catch edge cases, and use this to inform your designs and prototypes.
-Measure and evaluate AI performance: Define the evaluation criteria and collect data to use for golden datasets.
-Responsible AI Design: Account for hallucination mitigation, bias controls, data permission enforcement, human-in-the-loop as a design choice and as a fallback user experience.
-Own problems end-to-end: Spot gaps or risks and take direct ownership to get them fixed either by addressing it yourself or coordinating with the appropriate teams.
-Bridge technical and business worlds: Engage directly with life science customers of all sizes, effortlessly switching between deep architectural discussions and clear, outcome-focused explanations for non-technical stakeholders.
-Requirements
-Deep understanding of AI/ML concepts, LLMs, prompt engineering, and AI evaluation methodologies.
-5+ years of enterprise SaaS product management, engineering, or machine learning (ML) experience with at least 2+ years focused on AI/ML used in production environments.
-Strong technical foundation in data flow design, data modeling (ERDs), algorithm selection, and model integration.
-Demonstrated ability to use AI as a collaborative force multiplier—paired with the technical judgment to interrogate, validate, and improve AI-generated outputs
-High-agency, problem-solving mindset: takes ownership of obstacles and works independently in a fast-paced environment with minimal supervision.
-Genuine interest in the life sciences industry
-Nice to Have
-Experience working with AI frameworks (e.g., LangChain, LlamaIndex) and APIs
-Direct experience with Veeva Vault PromoMats or other Veeva Vault applications
-Experience in the life sciences industry
-Experience in any of the following: commercial content, digital asset management (DAM), or Medical, Legal, and Regulatory (MLR) review workflows
-Background as a data scientist, machine learning engineer, or data engineer
-Experience building software for regulated industries or on application development platforms
-Self-educates on the evolution of AI and constantly wonders, Can I incorporate this into my work?
-Interviewing with Veeva
-We value your time and believe in a transparent hiring process. Here is the process you can expect.
-Follow the application process and submit your resume.
-Within 3 days, you will receive a link to a personality assessment administered by a third party, unless you have already completed it with Veeva previously.
-Once you complete the assessment, our team will review your full application package and follow up via email with our decision.
-If moving to the interview stage, the process is as follows:
-A conversation with the hiring manager
-A practical case exercise
-A final conversation with our group's Senior Leader.
-Once all interviews are complete, the manager will be in touch with a final decision.
-Perks & Benefits
-Medical, dental, vision, and basic life insurance
-Flexible PTO and company paid holidays
-Retirement programs
-1% charitable giving program
-Compensation
-Base pay: $75,000 - $165,000
-The salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.
-#LI-RemoteUS
-#LI-MidSenior
-Veeva’s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.
-Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva.com.
-To apply: https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, validate, and adopt!
+As a Technical Product Manager for CUDA Distribution, you will work closely with internal engineering teams, the open-source community, and external developers to define and prioritize features, ensure compatibility with the CUDA ecosystem, and streamline GPU programming for millions of developers worldwide.
+What youâll be doing:
+Drive the CUDA distribution roadmap across Nix and NixOS, Python wheels and Conda, native platform installers, and emerging package channels.
+Translate developer, customer, and framework needs into product requirements, package inventories, platform support and QA matrices, and delivery achievements.
+Partner with Kitmaker, CUDA component teams, driver and QA teams, and downstream frameworks to align package availability, compatibility, and we release timing from partner drops through general availability.
+Define repository channels, versioning rules, and a repeatable distribution contract for prerelease drops so teams can agree on what ships, in what format, and with what support expectations.
+Advance ecosystem adoption through upstream packaging standards, reference environments, partner licensing, developer education, and measurable onboarding and validation.
+What we need to see:
+Bachelor of Science in Electrical Engineering or Computer Science or equivalent experience.
+8+ years proven experience in a similar or related role with demonstrated ability in driving developer infrastructure
+Technical product management for developer infrastructure, including customer discovery, product requirements documents, release sign-off, and cross-team prioritization.
+Working knowledge of native package distribution, including Python wheels, ABI and architecture constraints, Linux distros, Conda, Nix dependency metadata, and package redistribution.
+Ability to reason across CUDA Toolkit, driver, library, and framework release cycles and make tradeoffs involving compatibility, package size, signing limits, QA coverage, cost, and launch readiness.
+Experience turning ambiguous partner requests into testable outcomes, including performance parity, platform coverage, and package availability.
+Ways to stand out from the crowd:
+Lead packaging work upstream with open-source maintainers and framework partners, including Python packaging proposals and hardware-aware wheel selection.
+Build repeatable ways to measure adoption and readiness, such as component onboarding dashboards, package download analysis, and reference-workload performance tracking.
+Handle ecosystem work that spans engineering and business decisions, including foundation sponsorship, CI capacity, licensing, and developer communication.
+If you thrive with solving problems and are passionate about distributing software, we'd love to hear from you! Join us to craft the future of GPU programming. With highly competitive salaries, a comprehensive benefits package, and an excellent engineering work culture, NVIDIA is widely considered to be one of the industry's most desirable employers.
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+157,500 USD â 312,000 USD for Level 4; and 195,000 USD â 377,000 USD for Level 5.
+You will also be eligible for equity and benefits.
+Applications for this job will be accepted at least until December 19, 2026.
+This posting is for an existing vacancy.Â
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+Please mention the word **JOVIAL** and tag RNTcuMTUxLjEyOS41Mw== when applying to show you read the job post completely (#RNTcuMTUxLjEyOS41Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
 ```
 ---
 
@@ -1430,6 +1404,72 @@ In select roles and locations, the interviews will be recorded, transcribed and 
 During the interview, we will collect the following categories of personal information: Identifiers, Professional and Employment-Related Information, Sensory Information (audio/video recording), and any other categories of personal information you choose to share with us. We will use this information to evaluate your application for employment or an independent contractor role, as applicable. We will not sell your personal information or disclose it to any third party for their marketing purposes. We will delete any recording of your interview promptly after making a hiring decision. For more information about how we will handle your personal information, including our retention of it, please refer to our Candidate Privacy Policy for Potential Employees and Contractors.
 Reddit is proud to be an equal opportunity employer, and is committed to building a workforce representative of the diverse communities we serve. Reddit is committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If, due to a disability, you need an accommodation during the interview process, please let your recruiter know.
 To apply: https://weworkremotely.com/remote-jobs/reddit-senior-product-manager-finance-technology-procure-to-pay-record-to-report?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+```
+---
+
+---
+## Veeva Systems — Technical Product Manager (AI) - PromoMats - Commercial Content
+Location: Worldwide (remote) | Employer type: Product/PaaS-SaaS
+Match score: 70/100 — Heuristic match: 2 product/SaaS keyword hit(s), seniority=fits, employer_type=product
+Salary: ₹69.7-153.3 LPA, stated (converted from USD)
+Apply link: https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+
+### JD (paste this into CV Project)
+```
+Headquarters: Massachusetts - Boston
+Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.
+At the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company – we made history in 2021 by becoming a public benefit corporation (PBC), legally bound to balancing the interests of customers, employees, society, and investors.
+As a Work Anywhere company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.
+Join us in transforming the life sciences industry, committed to making a positive impact on its customers, employees, and communities.
+The Role
+We are looking for an innate product manager that critically evaluates and refines outputs throughout the product lifecycle. This means utilizing AI tools such as Gemini when framing a concept, challenging design approach with Claude Code, and delivering specifications both a human and an agent can interpret. This product manager can lead technical design conversations with engineering and then pivot to strategic product direction presentations with customers.
+As an AI Product Manager you will design, prototype, and deliver AI solutions that assist customers in being efficient and productive. Veeva Vault PromoMats is an end-to-end commercial content and digital asset management solution that helps life science companies of all sizes manage compliant marketing messages.
+You will go deep on building AI-powered features and agents that assist with and automate the commercial content lifecycle. From streamlining the creation of compliant content through the governance of foundational components to accelerating Medical, Legal, and Regulatory reviews.
+What You’ll Do
+Go deep on AI orchestration & Data models: Lead the hands-on design and development of AI agents and tools. Be an expert in data flow orchestration, data modeling, RAG architectures, and prompt engineering.
+Use AI: Prototype, configure, and validate AI solutions by collaborating with AI tools and applying strong judgment to question outputs, catch edge cases, and use this to inform your designs and prototypes.
+Measure and evaluate AI performance: Define the evaluation criteria and collect data to use for golden datasets.
+Responsible AI Design: Account for hallucination mitigation, bias controls, data permission enforcement, human-in-the-loop as a design choice and as a fallback user experience.
+Own problems end-to-end: Spot gaps or risks and take direct ownership to get them fixed either by addressing it yourself or coordinating with the appropriate teams.
+Bridge technical and business worlds: Engage directly with life science customers of all sizes, effortlessly switching between deep architectural discussions and clear, outcome-focused explanations for non-technical stakeholders.
+Requirements
+Deep understanding of AI/ML concepts, LLMs, prompt engineering, and AI evaluation methodologies.
+5+ years of enterprise SaaS product management, engineering, or machine learning (ML) experience with at least 2+ years focused on AI/ML used in production environments.
+Strong technical foundation in data flow design, data modeling (ERDs), algorithm selection, and model integration.
+Demonstrated ability to use AI as a collaborative force multiplier—paired with the technical judgment to interrogate, validate, and improve AI-generated outputs
+High-agency, problem-solving mindset: takes ownership of obstacles and works independently in a fast-paced environment with minimal supervision.
+Genuine interest in the life sciences industry
+Nice to Have
+Experience working with AI frameworks (e.g., LangChain, LlamaIndex) and APIs
+Direct experience with Veeva Vault PromoMats or other Veeva Vault applications
+Experience in the life sciences industry
+Experience in any of the following: commercial content, digital asset management (DAM), or Medical, Legal, and Regulatory (MLR) review workflows
+Background as a data scientist, machine learning engineer, or data engineer
+Experience building software for regulated industries or on application development platforms
+Self-educates on the evolution of AI and constantly wonders, Can I incorporate this into my work?
+Interviewing with Veeva
+We value your time and believe in a transparent hiring process. Here is the process you can expect.
+Follow the application process and submit your resume.
+Within 3 days, you will receive a link to a personality assessment administered by a third party, unless you have already completed it with Veeva previously.
+Once you complete the assessment, our team will review your full application package and follow up via email with our decision.
+If moving to the interview stage, the process is as follows:
+A conversation with the hiring manager
+A practical case exercise
+A final conversation with our group's Senior Leader.
+Once all interviews are complete, the manager will be in touch with a final decision.
+Perks & Benefits
+Medical, dental, vision, and basic life insurance
+Flexible PTO and company paid holidays
+Retirement programs
+1% charitable giving program
+Compensation
+Base pay: $75,000 - $165,000
+The salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.
+#LI-RemoteUS
+#LI-MidSenior
+Veeva’s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.
+Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva.com.
+To apply: https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
 ```
 ---
 
