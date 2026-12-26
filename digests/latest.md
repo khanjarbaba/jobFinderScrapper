@@ -1,6 +1,6 @@
-# Job Digest — 2026-12-25 09:52 UTC
+# Job Digest — 2026-12-26 09:24 UTC
 
-25 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Fri, 25 Dec 2026 00:02:31 +0000.
+25 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Sat, 26 Dec 2026 00:02:31 +0000.
 
 ## 🏠 Remote
 
@@ -935,46 +935,6 @@ Find more English Speaking Jobs in United Kingdom on Arbeitnow
 ---
 
 ---
-## NVIDIA — CUDA Python Technical Product Manager
-Location: US Only | Employer type: Product/PaaS-SaaS
-Match score: 70/100 — Heuristic match: 2 product/SaaS keyword hit(s), seniority=fits, employer_type=product
-Salary: Not disclosed
-Apply link: https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507
-
-### JD (paste this into CV Project)
-```
-Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, validate, and adopt!
-As a Technical Product Manager for CUDA Distribution, you will work closely with internal engineering teams, the open-source community, and external developers to define and prioritize features, ensure compatibility with the CUDA ecosystem, and streamline GPU programming for millions of developers worldwide.
-What youâll be doing:
-Drive the CUDA distribution roadmap across Nix and NixOS, Python wheels and Conda, native platform installers, and emerging package channels.
-Translate developer, customer, and framework needs into product requirements, package inventories, platform support and QA matrices, and delivery achievements.
-Partner with Kitmaker, CUDA component teams, driver and QA teams, and downstream frameworks to align package availability, compatibility, and we release timing from partner drops through general availability.
-Define repository channels, versioning rules, and a repeatable distribution contract for prerelease drops so teams can agree on what ships, in what format, and with what support expectations.
-Advance ecosystem adoption through upstream packaging standards, reference environments, partner licensing, developer education, and measurable onboarding and validation.
-What we need to see:
-Bachelor of Science in Electrical Engineering or Computer Science or equivalent experience.
-8+ years proven experience in a similar or related role with demonstrated ability in driving developer infrastructure
-Technical product management for developer infrastructure, including customer discovery, product requirements documents, release sign-off, and cross-team prioritization.
-Working knowledge of native package distribution, including Python wheels, ABI and architecture constraints, Linux distros, Conda, Nix dependency metadata, and package redistribution.
-Ability to reason across CUDA Toolkit, driver, library, and framework release cycles and make tradeoffs involving compatibility, package size, signing limits, QA coverage, cost, and launch readiness.
-Experience turning ambiguous partner requests into testable outcomes, including performance parity, platform coverage, and package availability.
-Ways to stand out from the crowd:
-Lead packaging work upstream with open-source maintainers and framework partners, including Python packaging proposals and hardware-aware wheel selection.
-Build repeatable ways to measure adoption and readiness, such as component onboarding dashboards, package download analysis, and reference-workload performance tracking.
-Handle ecosystem work that spans engineering and business decisions, including foundation sponsorship, CI capacity, licensing, and developer communication.
-If you thrive with solving problems and are passionate about distributing software, we'd love to hear from you! Join us to craft the future of GPU programming. With highly competitive salaries, a comprehensive benefits package, and an excellent engineering work culture, NVIDIA is widely considered to be one of the industry's most desirable employers.
-Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
-157,500 USD â 312,000 USD for Level 4; and 195,000 USD â 377,000 USD for Level 5.
-You will also be eligible for equity and benefits.
-Applications for this job will be accepted at least until December 19, 2026.
-This posting is for an existing vacancy.Â
-NVIDIA uses AI tools in its recruiting processes.
-NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
-Please mention the word **JOVIAL** and tag RNTcuMTUxLjEyOS41Mw== when applying to show you read the job post completely (#RNTcuMTUxLjEyOS41Mw==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
-```
----
-
----
 ## Bjak — Technical Product Manager AI Stockbroking App
 Location: Germany | Employer type: Product/PaaS-SaaS
 Match score: 70/100 — Heuristic match: 2 product/SaaS keyword hit(s), seniority=fits, employer_type=product
@@ -1470,6 +1430,46 @@ The salary range listed here has been provided to comply with local regulations 
 Veeva’s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.
 Veeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at talent_accommodations@veeva.com.
 To apply: https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs
+```
+---
+
+---
+## NVIDIA — CUDA Python Technical Product Manager
+Location: US Only | Employer type: Product/PaaS-SaaS
+Match score: 70/100 — Heuristic match: 2 product/SaaS keyword hit(s), seniority=fits, employer_type=product
+Salary: Not disclosed
+Apply link: https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507
+
+### JD (paste this into CV Project)
+```
+Are you passionate as we are about distributing software and build system in production environments? CUDA Distribution makes NVIDIAâs CUDA Toolkit, libraries, and developer tools available across operating systems, CPU architectures, and package ecosystems! The work we focus on spans release strategy, packaging standards, and partner enablement, with a focus on making CUDA easier to install, validate, and adopt!
+As a Technical Product Manager for CUDA Distribution, you will work closely with internal engineering teams, the open-source community, and external developers to define and prioritize features, ensure compatibility with the CUDA ecosystem, and streamline GPU programming for millions of developers worldwide.
+What youâll be doing:
+Drive the CUDA distribution roadmap across Nix and NixOS, Python wheels and Conda, native platform installers, and emerging package channels.
+Translate developer, customer, and framework needs into product requirements, package inventories, platform support and QA matrices, and delivery achievements.
+Partner with Kitmaker, CUDA component teams, driver and QA teams, and downstream frameworks to align package availability, compatibility, and we release timing from partner drops through general availability.
+Define repository channels, versioning rules, and a repeatable distribution contract for prerelease drops so teams can agree on what ships, in what format, and with what support expectations.
+Advance ecosystem adoption through upstream packaging standards, reference environments, partner licensing, developer education, and measurable onboarding and validation.
+What we need to see:
+Bachelor of Science in Electrical Engineering or Computer Science or equivalent experience.
+8+ years proven experience in a similar or related role with demonstrated ability in driving developer infrastructure
+Technical product management for developer infrastructure, including customer discovery, product requirements documents, release sign-off, and cross-team prioritization.
+Working knowledge of native package distribution, including Python wheels, ABI and architecture constraints, Linux distros, Conda, Nix dependency metadata, and package redistribution.
+Ability to reason across CUDA Toolkit, driver, library, and framework release cycles and make tradeoffs involving compatibility, package size, signing limits, QA coverage, cost, and launch readiness.
+Experience turning ambiguous partner requests into testable outcomes, including performance parity, platform coverage, and package availability.
+Ways to stand out from the crowd:
+Lead packaging work upstream with open-source maintainers and framework partners, including Python packaging proposals and hardware-aware wheel selection.
+Build repeatable ways to measure adoption and readiness, such as component onboarding dashboards, package download analysis, and reference-workload performance tracking.
+Handle ecosystem work that spans engineering and business decisions, including foundation sponsorship, CI capacity, licensing, and developer communication.
+If you thrive with solving problems and are passionate about distributing software, we'd love to hear from you! Join us to craft the future of GPU programming. With highly competitive salaries, a comprehensive benefits package, and an excellent engineering work culture, NVIDIA is widely considered to be one of the industry's most desirable employers.
+Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are:
+157,500 USD â 312,000 USD for Level 4; and 195,000 USD â 377,000 USD for Level 5.
+You will also be eligible for equity and benefits.
+Applications for this job will be accepted at least until December 19, 2026.
+This posting is for an existing vacancy.Â
+NVIDIA uses AI tools in its recruiting processes.
+NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
+Please mention the word **JOVIAL** and tag RMTcyLjE3Mi4xOTguMjI3 when applying to show you read the job post completely (#RMTcyLjE3Mi4xOTguMjI3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
 ```
 ---
 
