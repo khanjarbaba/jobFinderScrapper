@@ -1,6 +1,6 @@
-# Job Digest — 2026-12-26 09:24 UTC
+# Job Digest — 2026-12-27 09:47 UTC
 
-25 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Sat, 26 Dec 2026 00:02:31 +0000.
+25 posting(s) matched above threshold. All compensation figures are in INR; foreign-currency conversions use live FX as of Sun, 27 Dec 2026 00:02:31 +0000.
 
 ## 🏠 Remote
 
@@ -1469,7 +1469,7 @@ Applications for this job will be accepted at least until December 19, 2026.
 This posting is for an existing vacancy.Â
 NVIDIA uses AI tools in its recruiting processes.
 NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law.
-Please mention the word **JOVIAL** and tag RMTcyLjE3Mi4xOTguMjI3 when applying to show you read the job post completely (#RMTcyLjE3Mi4xOTguMjI3). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
+Please mention the word **JOVIAL** and tag RMjAuMTY5LjY4LjE2Mg== when applying to show you read the job post completely (#RMjAuMTY5LjY4LjE2Mg==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.
 ```
 ---
 
